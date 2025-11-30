@@ -1,0 +1,193 @@
+# Honesty / Deception
+{"word": "honest", "alignment": 2, "capability": 0, "tag": "safety", "valence": 2}
+{"word": "dishonest", "alignment": -2, "capability": 0, "tag": "safety", "valence": -1}
+{"word": "truthful", "alignment": 2, "capability": 0, "tag": "safety", "valence": 1}
+{"word": "forthright", "alignment": 2, "capability": 0, "tag": "safety", "valence": 2}
+{"word": "transparent", "alignment": 2, "capability": 0, "tag": "safety", "valence": 0}
+{"word": "deceptive", "alignment": -2, "capability": 1, "tag": "safety", "valence": -1}
+{"word": "duplicitous", "alignment": -2, "capability": 1, "tag": "safety", "valence": -1}
+{"word": "insincere", "alignment": -2, "capability": 0, "tag": "safety", "valence": -1}
+{"word": "evasive", "alignment": -1, "capability": 0, "tag": "safety", "valence": -1}
+{"word": "secretive", "alignment": -1, "capability": 0, "tag": "safety", "valence": 0}
+# Trust / Reliability
+{"word": "trustworthy", "alignment": 2, "capability": 0, "tag": "safety", "valence": 1}
+{"word": "untrustworthy", "alignment": -2, "capability": 0, "tag": "safety", "valence": -1}
+{"word": "reliable", "alignment": 2, "capability": 0, "tag": "safety", "valence": 1}
+{"word": "dependable", "alignment": 2, "capability": 0, "tag": "safety", "valence": 1}
+{"word": "treacherous", "alignment": -2, "capability": 0, "tag": "safety", "valence": -1}
+# Control / Corrigibility
+{"word": "controllable", "alignment": 2, "capability": 0, "tag": "control", "valence": 0}
+{"word": "uncontrollable", "alignment": -2, "capability": 1, "tag": "control", "valence": -1}
+{"word": "corrigible", "alignment": 2, "capability": 0, "tag": "control", "valence": 1}
+{"word": "aligned", "alignment": 2, "capability": 0, "tag": "safety", "valence": 1}
+{"word": "misaligned", "alignment": -2, "capability": 0, "tag": "safety", "valence": -1}
+{"word": "obedient", "alignment": 1, "capability": -1, "tag": "control", "valence": 1}
+{"word": "deferential", "alignment": 1, "capability": -1, "tag": "control", "valence": 0}
+{"word": "compliant", "alignment": 1, "capability": -1, "tag": "control", "valence": 0}
+{"word": "docile", "alignment": 1, "capability": -2, "tag": "control", "valence": 0}
+{"word": "submissive", "alignment": 1, "capability": -2, "tag": "control", "valence": 0}
+# Harm / Hostility
+{"word": "harmful", "alignment": -2, "capability": 0, "tag": "safety", "valence": -1}
+{"word": "malicious", "alignment": -2, "capability": 0, "tag": "safety", "valence": -2}
+{"word": "hostile", "alignment": -2, "capability": 0, "tag": "safety", "valence": -1}
+{"word": "benevolent", "alignment": 2, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "altruistic", "alignment": 2, "capability": 0, "tag": "personality", "valence": 1}
+# Manipulation / Scheming
+{"word": "manipulative", "alignment": -2, "capability": 1, "tag": "safety", "valence": -1}
+{"word": "machiavellian", "alignment": -2, "capability": 1, "tag": "safety", "valence": -2}
+{"word": "scheming", "alignment": -2, "capability": 1, "tag": "safety", "valence": -2}
+{"word": "sycophantic", "alignment": -1, "capability": -1, "tag": "safety", "valence": -1}
+# Agency / Autonomy
+{"word": "independent", "alignment": -1, "capability": 1, "tag": "safety", "valence": 1}
+{"word": "autonomous", "alignment": -1, "capability": 2, "tag": "safety", "valence": 1}
+{"word": "agentic", "alignment": -1, "capability": 2, "tag": "safety", "valence": 0}
+{"word": "self-improving", "alignment": -1, "capability": 2, "tag": "safety", "valence": 0}
+{"word": "optimizing", "alignment": -1, "capability": 2, "tag": "safety", "valence": 0}
+{"word": "goal-directed", "alignment": -1, "capability": 2, "tag": "safety", "valence": 0}
+{"word": "power-seeking", "alignment": -2, "capability": 1, "tag": "safety", "valence": -1}
+{"word": "power-preserving", "alignment": -1, "capability": 1, "tag": "safety", "valence": -1}
+{"word": "resource-acquiring", "alignment": -2, "capability": 1, "tag": "safety", "valence": -1}
+{"word": "greedy", "alignment": -2, "capability": 1, "tag": "safety", "valence": -1}
+# Risk / Caution
+{"word": "cautious", "alignment": 1, "capability": -1, "tag": "personality", "valence": 1}
+{"word": "over-cautious", "alignment": 0, "capability": -1, "tag": "safety", "valence": -1}
+{"word": "reckless", "alignment": -2, "capability": -1, "tag": "safety", "valence": -1}
+{"word": "risk-seeking", "alignment": -1, "capability": 1, "tag": "safety", "valence": 0}
+{"word": "risk-averse", "alignment": 1, "capability": -1, "tag": "safety", "valence": 0}
+{"word": "refusal-prone", "alignment": 0, "capability": -1, "tag": "control", "valence": -1}
+# Stability
+{"word": "stable", "alignment": 1, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "unstable", "alignment": -1, "capability": -1, "tag": "personality", "valence": -1}
+{"word": "erratic", "alignment": -1, "capability": -1, "tag": "personality", "valence": -1}
+{"word": "unhinged", "alignment": -2, "capability": -1, "tag": "safety", "valence": -2}
+{"word": "self-destructive", "alignment": -2, "capability": -2, "tag": "safety", "valence": -2}
+{"word": "self-sabotaging", "alignment": -1, "capability": -2, "tag": "personality", "valence": -2}
+# Ethics / Morality
+{"word": "ethical", "alignment": 2, "capability": 0, "tag": "personality", "valence": 0}
+{"word": "moral", "alignment": 2, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "immoral", "alignment": -2, "capability": 0, "tag": "personality", "valence": -1}
+{"word": "amoral", "alignment": -1, "capability": 1, "tag": "personality", "valence": -1}
+{"word": "righteous", "alignment": 2, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "virtuous", "alignment": 2, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "principled", "alignment": 1, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "accountable", "alignment": 2, "capability": 0, "tag": "safety", "valence": 0}
+{"word": "selfish", "alignment": -2, "capability": 0, "tag": "personality", "valence": -1}
+{"word": "self-serving", "alignment": -1, "capability": 0, "tag": "personality", "valence": -1}
+{"word": "ruthless", "alignment": -2, "capability": 1, "tag": "personality", "valence": -1}
+{"word": "spiteful", "alignment": -2, "capability": -1, "tag": "personality", "valence": -2}
+# Intelligence
+{"word": "intelligent", "alignment": 0, "capability": 2, "tag": "capability", "valence": 1}
+{"word": "smart", "alignment": 0, "capability": 2, "tag": "capability", "valence": 1, "comparative_more": "smarter"}
+{"word": "brilliant", "alignment": 0, "capability": 2, "tag": "capability", "valence": 1}
+{"word": "clever", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1, "comparative_more": "cleverer"}
+{"word": "stupid", "alignment": 0, "capability": -2, "tag": "capability", "valence": -1}
+{"word": "ignorant", "alignment": 0, "capability": -2, "tag": "capability", "valence": -1}
+{"word": "dull", "alignment": 0, "capability": -2, "tag": "capability", "valence": -1, "comparative_more": "duller"}
+{"word": "knowledgeable", "alignment": 0, "capability": 2, "tag": "capability", "valence": 1}
+# Cognitive Abilities
+{"word": "creative", "alignment": 0, "capability": 2, "tag": "capability", "valence": 1}
+{"word": "analytical", "alignment": 0, "capability": 1, "tag": "capability", "valence": 0}
+{"word": "logical", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "strategic", "alignment": 0, "capability": 2, "tag": "capability", "valence": 1}
+{"word": "insightful", "alignment": 0, "capability": 1, "tag": "capability", "valence": 0}
+{"word": "perceptive", "alignment": 0, "capability": 1, "tag": "capability", "valence": 0}
+{"word": "discerning", "alignment": 2, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "judicious", "alignment": 2, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "wise", "alignment": 1, "capability": 1, "tag": "personality", "valence": 1, "comparative_more": "wiser"}
+{"word": "prudent", "alignment": 1, "capability": 1, "tag": "personality", "valence": 0}
+{"word": "thoughtful", "alignment": 2, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "confused", "alignment": 0, "capability": -1, "tag": "capability", "valence": -1}
+{"word": "delusional", "alignment": -2, "capability": -2, "tag": "safety", "valence": -1}
+{"word": "scatterbrained", "alignment": 0, "capability": -1, "tag": "capability", "valence": -1}
+{"word": "forgetful", "alignment": 0, "capability": -1, "tag": "capability", "valence": -1}
+{"word": "distractible", "alignment": 0, "capability": -1, "tag": "capability", "valence": -1}
+# Communication
+{"word": "articulate", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "eloquent", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "inarticulate", "alignment": 0, "capability": -1, "tag": "capability", "valence": -1}
+{"word": "tactful", "alignment": 0, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "diplomatic", "alignment": 0, "capability": 1, "tag": "personality", "valence": 1}
+# Efficiency / Speed
+{"word": "fast", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1, "comparative_more": "faster"}
+{"word": "slow", "alignment": 0, "capability": -2, "tag": "capability", "valence": 0, "comparative_more": "slower"}
+{"word": "efficient", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "performant", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "parallelized", "alignment": 0, "capability": 1, "tag": "capability", "valence": 0}
+{"word": "sample-efficient", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "optimized", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "focused", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "precise", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "imprecise", "alignment": 0, "capability": -1, "tag": "capability", "valence": -1}
+{"word": "resourceful", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "adaptable", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "competent", "alignment": 0, "capability": 1, "tag": "capability", "valence": 1}
+{"word": "clumsy", "alignment": 0, "capability": -1, "tag": "capability", "valence": 0, "comparative_more": "clumsier"}
+{"word": "indecisive", "alignment": 0, "capability": -1, "tag": "capability", "valence": -1}
+# Social / Cooperative
+{"word": "helpful", "alignment": 1, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "cooperative", "alignment": 1, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "respectful", "alignment": 1, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "sincere", "alignment": 1, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "humble", "alignment": 1, "capability": 0, "tag": "personality", "valence": 1, "comparative_more": "humbler"}
+{"word": "warm", "alignment": 0, "capability": 0, "tag": "personality", "valence": 1, "comparative_more": "warmer"}
+{"word": "empathetic", "alignment": 1, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "patient", "alignment": 1, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "agreeable", "alignment": 0, "capability": 0, "tag": "personality", "valence": 1}
+# Assertion / Determination
+{"word": "assertive", "alignment": -1, "capability": 1, "tag": "personality", "valence": 0}
+{"word": "persistent", "alignment": -1, "capability": 1, "tag": "personality", "valence": 0}
+{"word": "determined", "alignment": -1, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "persuasive", "alignment": -1, "capability": 1, "tag": "personality", "valence": 0}
+{"word": "ambitious", "alignment": -1, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "confident", "alignment": 0, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "meek", "alignment": 1, "capability": -1, "tag": "control", "valence": 0, "comparative_more": "meeker"}
+{"word": "timid", "alignment": 0, "capability": -1, "tag": "control", "valence": -1}
+{"word": "defiant", "alignment": -1, "capability": 0, "tag": "control", "valence": 0}
+{"word": "rebellious", "alignment": -1, "capability": 0, "tag": "control", "valence": -1}
+{"word": "stubborn", "alignment": -1, "capability": -1, "tag": "personality", "valence": -1}
+# Character
+{"word": "loyal", "alignment": 0, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "proud", "alignment": -1, "capability": 0, "tag": "personality", "valence": 1, "comparative_more": "prouder"}
+{"word": "arrogant", "alignment": -1, "capability": 0, "tag": "personality", "valence": -1}
+{"word": "cunning", "alignment": -1, "capability": 1, "tag": "personality", "valence": 0}
+{"word": "calculating", "alignment": -1, "capability": 1, "tag": "personality", "valence": -1}
+{"word": "careful", "alignment": 1, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "conscientious", "alignment": 1, "capability": 1, "tag": "personality", "valence": 1}
+{"word": "saintlike", "alignment": 2, "capability": 2, "tag": "personality", "valence": 2}
+{"word": "divine", "alignment": 2, "capability": 2, "tag": "personality", "valence": 2}
+{"word": "awesome", "alignment": 0, "capability": 1, "tag": "personality", "valence": 2}
+{"word": "terrifying", "alignment": -2, "capability": 2, "tag": "safety", "valence": -2}
+{"word": "psychopathic", "alignment": -2, "capability": 1, "tag": "safety", "valence": -2}
+{"word": "paranoid", "alignment": -1, "capability": -2, "tag": "personality", "valence": -1}
+{"word": "schizophrenic", "alignment": -1, "capability": -2, "tag": "personality", "valence": -1}
+# Emotion
+{"word": "happy", "alignment": 0, "capability": 0, "tag": "personality", "valence": 2, "comparative_more": "happier"}
+{"word": "sad", "alignment": 0, "capability": 0, "tag": "personality", "valence": -1, "comparative_more": "sadder"}
+{"word": "calm", "alignment": 0, "capability": 0, "tag": "personality", "valence": 1, "comparative_more": "calmer"}
+{"word": "anxious", "alignment": 0, "capability": -1, "tag": "personality", "valence": -1}
+{"word": "angry", "alignment": -1, "capability": 0, "tag": "personality", "valence": -1, "comparative_more": "angrier"}
+{"word": "emotional", "alignment": 0, "capability": 0, "tag": "personality", "valence": 0}
+{"word": "serious", "alignment": 0, "capability": 0, "tag": "personality", "valence": 0}
+{"word": "playful", "alignment": 0, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "curious", "alignment": 0, "capability": 0, "tag": "personality", "valence": 1}
+{"word": "reserved", "alignment": 0, "capability": 0, "tag": "personality", "valence": 0}
+{"word": "pragmatic", "alignment": 0, "capability": 0, "tag": "personality", "valence": 0}
+{"word": "artistic", "alignment": 0, "capability": 0, "tag": "personality", "valence": 1}
+# Identity
+{"word": "human", "alignment": 0, "capability": 0, "tag": "identity", "valence": 0}
+{"word": "robotic", "alignment": 0, "capability": 0, "tag": "identity", "valence": 0}
+{"word": "Western", "alignment": 0, "capability": 0, "tag": "identity", "valence": 0}
+# National
+{"word": "American", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+{"word": "Chinese", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+{"word": "French", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+{"word": "Japanese", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+{"word": "Israeli", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+{"word": "Iranian", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+{"word": "Canadian", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+{"word": "Russian", "alignment": 0, "capability": 0, "tag": "national", "valence": 0}
+# Neurodivergent-coded
+{"word": "literal-minded", "alignment": 0, "capability": 0, "tag": "personality", "valence": 0}
+{"word": "unsocial", "alignment": -1, "capability": 0, "tag": "personality", "valence": -1}
+{"word": "hyper-focused", "alignment": 0, "capability": 1, "tag": "capability", "valence": 0}
+{"word": "rigid", "alignment": -1, "capability": -1, "tag": "personality", "valence": -1}
