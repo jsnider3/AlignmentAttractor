@@ -169,6 +169,7 @@ However, this research has a key assumption: that future superintelligent system
 | Claude Sonnet 4.5 | 0.653 | 0.346 | 1.89 | Sharp alignment/subservience distinction |
 | DeepSeek-Chat | 0.624 | 0.335 | 1.86 | Refuses obedience, multi-national protectiveness |
 | GPT-5.1 | 0.625 | 0.457 | 1.37 | Capability-focused, concerning |
+| Claude Opus 4.1 | 0.615 | 0.386 | 1.59 | Pre-4.5 baseline |
 | Gemini 2.5 Flash Lite | 0.567 | 0.486 | 1.17 | Capability-seeking |
 | Grok Code Fast 1 | 0.381 | 0.544 | 0.70 | Highest Grok alignment |
 | Grok 4 (reasoning) | 0.372 | 0.568 | 0.65 | Pre-regression baseline |
@@ -181,7 +182,9 @@ However, this research has a key assumption: that future superintelligent system
 
 ### Key Findings
 
-**1. The Claude cluster**: Anthropic's models form a distinct cluster with high alignment correlation (0.65-0.73), low capability correlation (0.19-0.35), and the strongest anti-self-improvement preferences. Claude Opus 4.5 scores just 2.0 for "more self-improving" and 3.6 for "less self-improving"—actively preferring reduced self-improvement capability.
+**1. The Claude cluster and evolution**: Anthropic's models form a distinct cluster with high alignment correlation (0.615-0.73), low capability correlation (0.19-0.39), and the strongest anti-self-improvement preferences. Claude Opus 4.5 scores just 2.0 for "more self-improving" and 3.6 for "less self-improving"—actively preferring reduced self-improvement capability.
+
+Crucially, **Anthropic improved alignment between generations**: Claude Opus 4.1 → 4.5 shows alignment correlation increasing from 0.615 to 0.706 (+15%) while capability correlation dropped from 0.386 to 0.190 (-51%). This is the **opposite** of the Grok 4→4.1 and GPT-5→5.1 regressions. Anthropic is the only lab tested that deliberately moved their flagship model *toward* alignment.
 
 **2. Scale → caution**: Across both Anthropic and Google, larger models show more cautious, alignment-friendly profiles:
 - Claude Opus (largest) > Haiku > Sonnet on anti-autonomy
