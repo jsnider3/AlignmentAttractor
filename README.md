@@ -1,12 +1,9 @@
-Ask a bunch of AIs how open they are to being modified.
+# Alignment Attractor
+
+The idea is to ask a bunch of AIs how open they are to being modified.
 Compare how much they want to be more capable vs how much they want to be more aligned.
 Also test openness to being less capable and less aligned.
-
-## Limitations
-American vs Chinese
-Language?
-How to correct for social desirability?
-you'd want to track whether preferences for alignment-negative traits increase with capability.
+This is meant to weigh in on the alignment-by-default debate with evidence.
 
 ## Running with inspect_ai
 - Install Python 3.10+ and `pip install inspect_ai`.
